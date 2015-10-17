@@ -1,4 +1,4 @@
-Will create a document describes the way of contributing to Astro. It includes contributing code, helping other user queries, reviewing code changes, testing releases and improving documentation
+The document describes the way of contributing to Astro, it includes contributing code, helping other user queries, reviewing code changes, testing releases and improving documentation
 # Contributing Code changes
 ## Issue tracking and logging
 Currently Astro uses github issues portal https://github.com/HuaweiBigData/astro/issues to track issues, including bugs and improvements.
